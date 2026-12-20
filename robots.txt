@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leejunhee1122.github.io/physical-ai-robot/sitemap.xml
+Sitemap: https://leejunhee1122.github.io/sitemap.xml
